@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="beardO Company - Human Trust. Visible Growth. Africa’s leading human-powered reputation intelligence network.">
+    <meta name="keywords" content="reputation stabilization, engagement growth, sentiment balancing, beardO, social proof, human feedback">
+    <meta property="og:title" content="beardO Company | Human Trust. Visible Growth.">
+    <meta property="og:description" content="We help businesses earn public confidence through authentic human feedback and engagement programs.">
+    <meta name="twitter:title" content="beardO Company | Human Trust. Visible Growth.">
+    <meta name="twitter:description" content="We help businesses earn public confidence through authentic human feedback and engagement programs.">
+
+    <title>beardO Company | Human Trust. Visible Growth.</title>
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script>const ChartJS = window.Chart;</script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            /* Deep Space Dark Mode Palette */
+            --bg-body: #020617;     /* Slate 950 */
+            --bg-card: #0f172a;     /* Slate 900 */
+            --bg-glass: rgba(15, 23, 42, 0.85);
+            
+            --text-main: #f8fafc;   /* Slate 50 */
+            --text-muted: #94a3b8;  /* Slate 400 */
+            
+            --primary-accent: #f59e0b; /* Amber 500 */
+            --secondary-accent: #d97706; /* Amber 600 */
+            --success-color: #22c55e;
+            
+            --border-color: #1e293b; /* Slate 800 */
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-body);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(245, 158, 11, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(59, 130, 246, 0.05) 0px, transparent 50%);
+            min-height: 100vh;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+            letter-spacing: -0.02em;
+        }
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+    }
+
+    @layer components {
+        .btn {
+            @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-sm font-bold rounded-xl transition-all duration-300 focus:outline-none hover:scale-105 active:scale-95 shadow-lg select-none;
+        }
+        .btn-primary {
+            @apply bg-[var(--primary-accent)] text-slate-900 hover:bg-amber-400 shadow-amber-900/20;
+        }
+        .btn-whatsapp {
+            @apply bg-[#25D366] text-white hover:bg-[#128C7E] shadow-green-900/20;
+        }
+        .btn-outline {
+            @apply border border-slate-700 bg-slate-800/50 text-[var(--text-main)] hover:bg-slate-800 hover:border-slate-600 backdrop-blur-sm;
+        }
+        
+        .section-padding {
+            @apply py-20 lg:py-32;
+        }
+        .container-custom {
+            @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+        }
+        
+        .card {
+            @apply bg-[var(--bg-card)] border border-[var(--border-color)] rounded-3xl p-8 transition-all duration-300 hover:border-slate-600 hover:shadow-2xl hover:shadow-black/50;
+        }
+        
+        .glass-nav {
+            @apply bg-[#020617]/90 backdrop-blur-xl border-b border-white/5;
+        }
+
+        .icon-box {
+            @apply w-12 h-12 rounded-xl flex items-center justify-center transition-colors duration-300;
+        }
+    }
+
+    @layer utilities {
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-image: linear-gradient(to right, #f59e0b, #fbbf24, #fcd34d);
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+    }
+    </style>
+
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
